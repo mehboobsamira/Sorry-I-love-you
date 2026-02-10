@@ -1,0 +1,58 @@
+
+body{
+  margin:0;
+  font-family: 'Arial', sans-serif;
+  background: radial-gradient(circle at top,#ffb6c1,#fff);
+  text-align:center;
+  overflow:hidden;
+}
+#stage{
+  height:80vh;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+}
+#teddy{
+  font-size:120px;
+  animation:dance 1s infinite alternate;
+}
+@keyframes dance{
+  from{transform:rotate(-8deg);}
+  to{transform:rotate(8deg);}
+}
+#text{
+  font-size:26px;
+  margin:20px;
+  min-height:60px;
+}
+.type{
+  animation:type 2s steps(20) forwards;
+  white-space:nowrap;
+  overflow:hidden;
+  border-right:2px solid pink;
+}
+@keyframes type{
+  from{width:0}
+  to{width:100%}
+}
+.rain{
+  position:fixed;
+  top:-10%;
+  animation:fall 4s linear forwards;
+}
+@keyframes fall{
+  to{top:110%; opacity:0;}
+}
+#meter{
+  margin-top:10px;
+  font-weight:bold;
+}
+#start{
+  padding:14px 30px;
+  font-size:18px;
+  border:none;
+  border-radius:30px;
+  background:#ff4f8b;
+  color:white;
+}
